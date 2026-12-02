@@ -102,3 +102,45 @@
 
 # while Loop - Booking System Menu
 
+# print("\n=== Booking Menu ===")
+# choice = 0
+
+# while choice != 3:
+#     print("1. Book Ticket")
+#     print("2. Check Status") 
+#     print("3. Exit")
+#     choice = int(input("Enter your choice: "))
+
+#     if choice == 1:
+#         print("Booking Ticket.....")
+#     elif choice == 2:
+#         print("Checking Status")
+#     elif choice == 3:
+#         print("Thank you for using Indian Railways!")        
+#     else:
+#         print("Invalid Choice!")
+        
+# def calculate_ticket_price(distance,class_type):
+#     base_rate =0.5
+
+#     if class_type == "Sleeper":
+#         multiplier = 1.0
+#     elif class_type == "AC 3 Tier":
+#         multiplier = 1.5
+#     elif class_type == "AC 2 Tier":
+#         multiplier = 2.0
+#     elif class_type == "AC 1st Class":
+#         multiplier = 3.0
+#     else:
+#         multiplier = 1.0
+
+#     price = distance * base_rate * multiplier
+
+#     return round(price,2)
+
+# distance = 500
+# class_type = "AC 2 Tier"
+# price = calculate_ticket_price(distance,class_type)
+
+# print(f"Price for {distance}km in {class_type}: ₹{price}")/
+
