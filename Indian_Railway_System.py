@@ -144,3 +144,26 @@
 
 # print(f"Price for {distance}km in {class_type}: ₹{price}")/
 
+# # Ticket Booking
+
+# def book_ticket(passenger_name,age,destination,class_type = "Sleeper"):
+#     ticket = {
+#         "Passenger Name":passenger_name,
+#         "Age":age,
+#         "Destination":destination,
+#         "Booking ID":f"BK{hash(passenger_name)% 10000:04d}"
+#     }
+#     return ticket
+
+# def get_passenger_details(*args,**kwargs):
+#     print("Positional arguments: ", args)
+#     print("Keyword arguments: ",kwargs)
+
+# ticket1 = book_ticket("Rahul Kumar",28,"Mumbai")
+# ticket2 = book_ticket("Priya Singh",32,"Delhi","AC 3 Tier")
+
+# print("\nTicket 1: ",ticket1)
+# print("Ticket 2: ",ticket2)
+
+# get_passenger_details("Rahul",28,"Mumbai",class_type = "Sleeper",meal_preference = "Veg")
+

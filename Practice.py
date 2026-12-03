@@ -132,13 +132,47 @@
 
 # age_verification()
 
-def login(user_name):
-    password=input("Enter your password: ")
-    while password != "Nish06":
-        print("Wrong Password!")
-        password = input("Enter your password!: ")
+# def login(user_name):
+#     password=input("Enter your password: ")
+#     while password != "Nish06":
+#         print("Wrong Password!")
+#         password = input("Enter your password!: ")
 
-    else:
-        print(f"Hello! {user_name}")
-login("Nishika")
-            
+#     else:
+#         print(f"Hello! {user_name}")
+# login("Nishika")
+
+# def add(a,b):
+#     return a+b
+
+# def multiply(x,y):
+#     print(x*y)
+
+# add(2,3)
+# multiply(2,3)
+
+# print("Add: ",add(2,3))
+# print("Multiply:",multiply(2,3))
+
+# def student(name, age):
+#     print(f" {name} is (age) years old!")
+
+# student(age=27, name= "Veena")
+
+# def total_score(*marks) :
+#     print("Marks: ",marks)
+#     print("Total Score: ", sum(marks))
+#     import numpy as np
+#     print("Percentage:",np.mean(marks))
+# total_score(85,97,99)    
+
+# def employee_details(**details):
+#     for key,value in details.items():
+#         print(key,":",value)
+
+# employee_details(
+#     Emp_name="Veena",
+#     Age = 27,
+#     Department="IT",
+#     Salary = "10K"
+# )
