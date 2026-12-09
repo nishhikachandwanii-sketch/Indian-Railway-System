@@ -176,3 +176,15 @@
 #     Department="IT",
 #     Salary = "10K"
 # )
+# class myclass:
+#     total_students = 9
+
+#     def __init__(self,name,age):
+#         self.name=name
+#         self.age=age
+
+#     def info(self):
+#         print(f"{self.name} is {self.age} years old!")
+# std1=myclass("Veena",27)
+# std2=myclass("Aarti",28)
+# std3=myclass("Jay",25)
