@@ -188,3 +188,151 @@
 # std1=myclass("Veena",27)
 # std2=myclass("Aarti",28)
 # std3=myclass("Jay",25)
+
+# class student:
+#     def __init__(self,name,marks):
+#         self.name = name
+#         self.marks = marks
+#     def calculate_grade(self):
+#         try:
+#             avg = sum(self.marks) / len(self.marks)
+#             if avg >= 90:
+#                 return "A+"
+#             elif avg >= 75:
+#                 return "A"
+#             elif avg >= 60:
+#                 return "B"
+#             else:
+#                 return "C"
+#         except ZeroDivisionError:
+#             return "No Marks Entered!"
+
+# # Using the class
+# s1 = student("Amit", [85,90,80])
+# print(f"{s1.name}'s Grade: {s1.calculate_grade()}")
+
+# class FileReader:
+#     @staticmethod
+#     def read_file(filename):
+#         try:
+#             with open(filename, "r") as file:
+#                 return file.read()
+#         except FileNotFoundError:
+#             return "File not found. Please check the file path."
+
+# print(FileReader.read_file("sample.txt"))        
+
+# class BankAccount:
+#     def __init__(self,owner,balance):
+#         self.__balance = balance
+#         self.owner = owner
+
+#     def deposit(self,amount):
+#         if amount <= 0:
+#             raise ValueError
+#         self.__balance += amount
+
+#     def get_balance(self):
+#         return self.__balance
+
+# try:
+#     acc = BankAccount("Priya",1000)
+#     acc.deposit(-500)
+# except ValueError as e:
+#     print("Transaction failed:", e)
+
+# class Shape:
+#     def area(self):
+#         raise NotImplementedError("Subclass must implement this method")
+
+# class Circle(Shape):
+#     def __init__(self,radius):
+#         self.radius = radius
+#     def area(self):
+#         return 3.14 * self.radius**2
+
+# class Square(Shape):
+#     def __init__(self,side):
+#         self.side = side
+#     def area(self):
+#         return self.side**2
+
+# def show_area(Shape):
+#     try:
+#         print(f"Area: {Shape.area()}")
+#     except Exception as e:
+#         print("Error:", e)
+
+# show_area(Circle(5))
+# show_area(Square(4))
+
+# class Employee:
+#     company = "Tech Corp"
+
+#     def __init__(self,name,salary):
+#         self.name = name
+#         self.salary = salary
+
+#     @classmethod
+#     def change_company(cls, new_name):
+#         cls.company = new_name    
+
+# def validate_salary(emp):
+#     try:
+#         if emp.salary < 0:
+#             raise ValueError("Invalid Salary")
+#         print(f"{emp.name} works at {emp.company} and earns ₹{emp.salary}")
+#     except ValueError as e:
+#         print("Error:", e)
+
+# e1 = Employee("Raj",50000)
+# e2 = Employee("Veena",500000)
+# print(e1.company)
+# print(e2.company)
+# print(e1.name)
+# print(e2.name)    
+# Employee.change_company("NextGenTech")
+# print(e1.company)
+# print(e2.company)
+# validate_salary(e1)
+
+# class Engine:
+#     def start(self):
+#         print("Engine started")
+
+# class Car:
+#     def __init__(self,brand):
+#         self.brand = brand
+#         self.engine = Engine()
+
+#     def drive(self):
+#         try:
+#             self.engine.start()
+#             print(f"{self.brand} car is moving....")
+#         except AttributeError:
+#             print("Car has no engine!")
+
+# my_car = Car("Honda")
+# my_car.drive()                    
+
+class GPS:
+    def location(self):
+        return "Current location: Delhi"
+
+class Music:
+    def play(self):
+        print("Playing music.....")
+
+class SmartCar(GPS,Music):
+    def start_trip(self):
+        try:
+            print(self.location())
+            self.play()
+            print("Trip started successfully!")
+        except Exception as e:
+            print("Error during trip:", e)
+        finally:
+            print("System shutting down safely.")
+
+car = SmartCar()
+car.start_trip()                                

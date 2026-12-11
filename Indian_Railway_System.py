@@ -348,31 +348,31 @@
 
 # Magic Method:
 
-class Ticket:
+# class Ticket:
 
-    def __init__(self, pnr, passenger_name):
-        self.pnr = pnr
-        self.passenger_name = passenger_name
+#     def __init__(self, pnr, passenger_name):
+#         self.pnr = pnr
+#         self.passenger_name = passenger_name
 
-    def __str__(self):
-        return f"Ticket(PNR: {self.pnr}, Passenger: {self.passenger_name})"
+#     def __str__(self):
+#         return f"Ticket(PNR: {self.pnr}, Passenger: {self.passenger_name})"
 
-    def __repr__(self):
-        return f"Ticket(pnr='{self.pnr}', passenger_name='{self.passenger_name}')"
+#     def __repr__(self):
+#         return f"Ticket(pnr='{self.pnr}', passenger_name='{self.passenger_name}')"
 
-    def __eq__(self,other):
-        if isinstance(other,Ticket):
-            return self.pnr == other.pnr
-        return False
+#     def __eq__(self,other):
+#         if isinstance(other,Ticket):
+#             return self.pnr == other.pnr
+#         return False
 
-print("== Ticket Magic Methods ==")
+# print("== Ticket Magic Methods ==")
 
-ticket1 = Ticket("1234567890","Rahul Kumar")
-ticket2 = Ticket("1234567890","Rahul Kumar")
-ticket3 = Ticket("0987654321","Priya Singh")
+# ticket1 = Ticket("1234567890","Rahul Kumar")
+# ticket2 = Ticket("1234567890","Rahul Kumar")
+# ticket3 = Ticket("0987654321","Priya Singh")
 
-print(f"User-friendly: {ticket1}")
-print(f"Developer-Friendly: {repr(ticket2)}")
-print(f"Ticket1 == Ticket2: {ticket1 == ticket2}")
-print(f"Ticket1 == Ticket3: {ticket1 == ticket3}")
+# print(f"User-friendly: {ticket1}")
+# print(f"Developer-Friendly: {repr(ticket2)}")
+# print(f"Ticket1 == Ticket2: {ticket1 == ticket2}")
+# print(f"Ticket1 == Ticket3: {ticket1 == ticket3}")
 
